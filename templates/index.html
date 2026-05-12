@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>SQL Form Project</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="form-box">
+
+            <h1>Student Registration Form</h1>
+
+            <p class="subtitle">
+                Fill in your details below
+            </p>
+
+            <form action="/submit" method="POST">
+
+                <div class="input-group">
+
+                    <label>Full Name</label>
+
+                    <input type="text"
+                           name="name"
+                           placeholder="Enter your full name"
+                           required>
+
+                </div>
+
+                <div class="input-group">
+
+                    <label>Email Address</label>
+
+                    <input type="email"
+                           name="email"
+                           placeholder="Enter your email"
+                           required>
+
+                </div>
+
+                <div class="input-group">
+
+                    <label>Phone Number</label>
+
+                    <input type="text"
+                           name="phone"
+                           placeholder="Enter your phone number"
+                           required>
+
+                </div>
+
+                <div class="input-group">
+
+                    <label>Message</label>
+
+                    <textarea name="message"
+                              placeholder="Write your message"></textarea>
+
+                </div>
+
+                <button type="submit">
+                    Submit Form
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>
